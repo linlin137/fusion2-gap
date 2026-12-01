@@ -1,6 +1,6 @@
 # Fusion2 for GAP
 
-Fusion2 computes the simple objects and fusion rules of the group-theoretical fusion 2-category $\mathcal{C}(G,H,\pi,\psi):=\mathrm{Bimod}_{2\mathrm{Vec}_G^\pi}(\mathrm{Vect}_H^\psi)$. This software was developed for the results in our paper [arXiv:2611.40806](http://arxiv.org/abs/2611.40806). Please cite this paper if you use Fusion2.
+Fusion2 computes the simple objects and fusion rules of the group-theoretical fusion 2-category $\mathcal{C}(G,H,\pi,\psi):=\mathrm{Bimod}_{2\mathrm{Vec}_G^\pi}(\mathrm{Vect}_H^\psi)$. This code was developed for the results in our paper [arXiv:2611.40806](http://arxiv.org/abs/2611.40806). Please cite this paper if you use Fusion2.
 
 The input consists of a finite group $G$, a subgroup $H\leq G$, a 4-cocycle $\pi\in Z^4(G,\mathbb{C}^{\times})$, and a 3-cochain $\psi\in C^3(H,\mathbb C^{\times})$ satisfying $d \psi=\pi|_ H$. The output includes double-coset representatives, stabilizers, cochain labels, and fusion multiplicities. Fusion2 also tests whether $\mathcal{C}(G,H,\pi,\psi)$ is monoidally equivalent to $2\mathrm{Vec}_{\mathcal{G}}^{\pi'}$ or $2\mathrm{Rep}(\mathcal{G})$ for a finite 2-group $\mathcal{G}$ and returns the 2-group data for each model it finds.
 
